@@ -20,5 +20,10 @@ mu = mu_0 * (T/T0)**(3/2) * (T0+S)/(T+S)
 Re = (rho*V*c)/(mu)
 
 print(f'mu is {mu}, and Re = {Re}')
+deltaP = 9
+qinf = 0.211804 + 1.928442 *deltaP + 1.879374e-4*deltaP**2
+
+
+
 
 
