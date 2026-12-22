@@ -1,0 +1,97 @@
+Run_nr,Alpha_deg,sweep,peak_minus_Cp,transition_xc_from,transition_xc_to,separation_xc,state
+1,-5.0,up,0.32,,,,attached
+2,-4.5,up,0.23,,,,attached
+3,-4.0,up,0.06,,,,attached
+4,-3.5,up,-0.07,,,,attached
+5,-3.0,up,-0.04,0.864,0.908,,attached
+6,-2.5,up,0.03,0.864,0.908,,attached
+7,-2.0,up,0.09,0.864,0.908,,attached
+8,-1.5,up,0.15,0.819,0.864,,attached
+9,-1.0,up,0.2,0.819,0.864,,attached
+10,-0.5,up,0.27,0.819,0.864,,attached
+11,0.0,up,0.34,0.775,0.819,,attached
+12,0.5,up,0.43,0.775,0.819,,attached
+13,1.0,up,0.5,0.775,0.819,,attached
+14,1.5,up,0.56,0.73,0.775,,attached
+15,2.0,up,0.65,0.73,0.775,,attached
+16,2.5,up,0.72,0.73,0.775,,attached
+17,3.0,up,0.79,0.686,0.73,,attached
+18,3.5,up,0.87,0.686,0.73,,attached
+19,4.0,up,0.93,0.641,0.686,,attached
+20,4.5,up,1.06,0.641,0.686,,attached
+21,5.0,up,1.17,0.597,0.641,,attached
+22,5.5,up,1.27,0.552,0.597,,attached
+23,6.0,up,1.46,0.508,0.552,,attached
+24,6.5,up,1.64,,,,attached
+25,7.0,up,2.06,,,,attached
+26,7.5,up,2.53,,,,attached
+27,8.0,up,3.09,,,,attached
+28,8.5,up,3.57,,,,attached
+29,9.0,up,4.13,,,,attached
+30,9.5,up,4.54,,,,attached
+31,9.6,up,4.5,,,,attached
+32,9.7,up,4.54,,,,attached
+33,9.8,up,4.6,,,,attached
+34,9.9,up,4.7,,,,attached
+35,10.0,up,4.74,,,,attached
+36,10.1,up,4.79,,,,attached
+37,10.2,up,4.87,,,,attached
+38,10.3,up,4.88,,,,attached
+39,10.4,up,4.98,,,,attached
+40,10.5,up,5.1,,,0.819,trailing-edge separation
+41,10.6,up,5.08,,,,attached
+42,10.7,up,5.2,,,0.819,trailing-edge separation
+43,10.8,up,5.19,,,0.819,trailing-edge separation
+44,10.9,up,5.26,,,0.819,trailing-edge separation
+45,11.0,up,4.94,,,0.819,trailing-edge separation
+46,11.1,up,4.82,,,0.819,trailing-edge separation
+47,11.2,up,4.94,,,0.819,trailing-edge separation
+48,11.3,up,4.95,,,0.819,trailing-edge separation
+49,11.4,up,5.09,,,0.819,trailing-edge separation
+50,11.5,up,5.11,,,0.775,trailing-edge separation
+51,11.6,up,5.13,,,0.775,trailing-edge separation
+52,11.7,up,5.22,,,0.775,trailing-edge separation
+53,11.8,up,5.27,,,0.73,trailing-edge separation
+54,11.9,up,5.26,,,0.686,trailing-edge separation
+55,12.0,up,5.35,,,0.686,trailing-edge separation
+56,12.1,up,5.33,,,0.641,trailing-edge separation
+57,12.2,up,5.32,,,0.641,trailing-edge separation
+58,12.3,up,5.34,,,0.597,trailing-edge separation
+59,12.5,up,5.29,,,0.552,trailing-edge separation
+60,12.6,up,5.17,,,0.552,trailing-edge separation
+61,12.7,up,5.12,,,0.552,trailing-edge separation
+62,12.8,up,4.89,,,0.552,trailing-edge separation
+63,12.9,up,4.87,,,0.508,trailing-edge separation
+64,13.0,up,4.74,,,0.508,trailing-edge separation
+65,13.2,up,4.6,,,0.464,trailing-edge separation
+66,13.4,up,4.54,,,0.464,trailing-edge separation
+67,13.6,up,4.45,,,0.42,trailing-edge separation
+68,13.8,up,4.34,,,0.42,trailing-edge separation
+69,14.0,up,3.99,,,0.552,trailing-edge separation
+70,14.1,up,1.98,,,,stalled
+71,13.8,down,4.33,,,0.42,trailing-edge separation
+72,13.6,down,4.46,,,0.42,trailing-edge separation
+73,13.4,down,4.55,,,0.464,trailing-edge separation
+74,13.2,down,4.64,,,0.464,trailing-edge separation
+75,13.0,down,4.79,,,0.508,trailing-edge separation
+76,12.8,down,4.94,,,0.508,trailing-edge separation
+77,12.6,down,5.23,,,0.552,trailing-edge separation
+78,12.4,down,5.32,,,0.552,trailing-edge separation
+79,12.2,down,5.39,,,0.597,trailing-edge separation
+80,12.0,down,5.35,,,0.686,trailing-edge separation
+81,11.8,down,5.2,,,0.73,trailing-edge separation
+82,11.6,down,5.17,,,0.775,trailing-edge separation
+83,11.5,down,5.15,,,0.819,trailing-edge separation
+84,11.4,down,5.12,,,0.819,trailing-edge separation
+85,11.2,down,4.9,,,0.819,trailing-edge separation
+86,11.0,down,4.82,,,0.819,trailing-edge separation
+87,10.8,down,4.61,,,0.819,trailing-edge separation
+88,10.6,down,4.58,,,0.819,trailing-edge separation
+89,10.4,down,4.99,,,,attached
+90,10.2,down,4.88,,,,attached
+91,10.0,down,4.79,,,,attached
+92,9.8,down,4.62,,,,attached
+93,9.6,down,4.56,,,,attached
+94,9.4,down,4.49,,,,attached
+95,9.2,down,4.33,,,,attached
+96,9.0,down,4.12,,,,attached
