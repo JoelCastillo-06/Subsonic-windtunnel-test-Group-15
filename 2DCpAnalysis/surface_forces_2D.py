@@ -4,13 +4,6 @@ AE2130-II Low-speed wind tunnel test - 3.2.3 Aerodynamic forces, 2D SD6060.
 Lift, pressure drag, quarter-chord moment and centre of pressure from the
 surface pressure taps, uncorrected for wind tunnel effects.
 
-Put this file in the 2DCpAnalysis folder of the repo, next to:
-    SLT_practical_coordinates.xlsx              exact x and y of every tap
-    Organized_2D_Airfoil_Wind_Tunnel_Data.xlsx  measured pressures
-and run:  python surface_forces_2D.py
-Needs:    pip install numpy pandas matplotlib openpyxl
-
-It writes 2D_surface_forces.xlsx and four figures to the same folder.
 """
 
 from pathlib import Path
